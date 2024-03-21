@@ -363,6 +363,7 @@ ro.vendor.mtk_trustonic_tee_support=1
 ro.vendor.mtk_thermal_2_0=1
 
 # USB
+ro.usb.uvc.enabled=true
 vendor.usb.controller=11201000.usb0
 
 # Watchdog
