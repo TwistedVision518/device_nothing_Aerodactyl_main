@@ -78,8 +78,7 @@ PRODUCT_PACKAGES += \
     libextensioneffect
 
 PRODUCT_PACKAGES += \
-    MtkInCallService \
-    NothingDirac
+    MtkInCallService
 
 # Dolby Atmos
 $(call inherit-product, hardware/dolby/dolby.mk)
