@@ -684,12 +684,6 @@ vendor/bin/crossbuild/DataSet/SQLiteModule/db/port_select.db;MAKE_COPY_RULE_ONLY
 vendor/firmware/connfem.cfg
 vendor/firmware/conninfra.cfg
 
-# Dirac
-vendor/etc/dirac/dirac_resource.dar
-vendor/etc/dirac/interface.json
-vendor/lib64/soundfx/libdiraceffect_NTaidl.so
-vendor/lib64/libdirac.so
-
 # Display
 vendor/bin/hw/android.hardware.graphics.composer@3.4-service
 vendor/etc/displayconfig/display_id_4627039422300187648.xml

@@ -49,9 +49,6 @@
         <library name="volumesw" path="libvolumesw.so"/>
         <library name="extensioneffect" path="libextensioneffect.so"/>
         <library name="spatializersw" path="libspatializeraidl.so"/>
-        <!-- add for dirac support -->
-        <library name="dirac" path="libdiraceffect_NTaidl.so"/>
-        <!-- add for dirac support -->
 
         <!--DOLBY DAP-->
         <library name="dap" path="libswdap.so"/>
@@ -127,10 +124,6 @@
         <!--DOLBY SPATIALIZER-->
         <effect name="dolby_spatializer" library="dolby_spatializer" uuid="cc4677de-ff72-11eb-9a03-0242ac130003"/>
         <!--DOLBY END-->
-
-        <!-- add for dirac support -->
-        <effect name="dirac" library="dirac" uuid="ae737c63-f2c0-5457-909e-1e940c91b67b"/>
-        <!-- add for dirac support -->
     </effects>
 
     <preprocess>
