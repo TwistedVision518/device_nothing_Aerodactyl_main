@@ -31,7 +31,7 @@ on init
 
     # disable proactive compaction
     write /proc/sys/vm/compaction_proactiveness 0
-    write /proc/sys/vm/swappiness 60
+    write /proc/sys/vm/swappiness 133
 
     # memory reserve tuning
     write /proc/sys/vm/min_free_kbytes 27386
