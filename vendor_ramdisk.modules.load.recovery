@@ -192,3 +192,5 @@ arm_dsu_pmu.ko
 mtk-mmdvfs-v3-start.ko
 board_id.ko
 hardware_info.ko
+ft3681.ko
+touchpanel_event_notify.ko
