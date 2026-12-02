@@ -66,6 +66,7 @@ debug.mediatek.disp_decompress=1
 debug.renderengine.backend=skiavk
 debug.hwui.renderer=skiavk
 debug.sf.auto_latch_unsignaled=1
+debug.sf.enable_adpf_cpu_hint=true
 debug.sf.enable_gl_backpressure=0
 debug.sf.enable_hwc_vds=0
 debug.sf.enable_transaction_tracing=false
