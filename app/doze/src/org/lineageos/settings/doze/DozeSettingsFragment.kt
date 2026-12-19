@@ -7,8 +7,6 @@ package org.lineageos.settings.doze
 
 import android.app.Activity
 import android.app.AlertDialog
-import android.content.Context
-import android.content.DialogInterface
 import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
@@ -29,17 +27,6 @@ class DozeSettingsFragment : SettingsBasePreferenceFragment(), Preference.OnPref
 
     override fun onCreatePreferences(savedInstanceState: Bundle?, rootKey: String?) {
         setPreferencesFromResource(R.xml.doze_settings, rootKey)
-
-        val prefs = requireActivity().getSharedPreferences("doze_settings", Context.MODE_PRIVATE)
-        if (savedInstanceState == null && !prefs.getBoolean("first_help_shown", false)) {
-            AlertDialog.Builder(requireContext())
-                .setTitle(R.string.doze_settings_help_title)
-                .setMessage(R.string.doze_settings_help_text)
-                .setNegativeButton(R.string.dialog_ok) { _: DialogInterface, _: Int ->
-                    prefs.edit().putBoolean("first_help_shown", true).apply()
-                }
-                .show()
-        }
 
         val dozeEnabled = Utils.isDozeEnabled(requireContext())
         val switchBar = findPreference<MainSwitchPreference>(Utils.DOZE_ENABLE)!!
