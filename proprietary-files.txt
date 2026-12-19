@@ -828,7 +828,6 @@ vendor/lib64/vendor.mediatek.hardware.apmonitor@2.0.so|813c0fa713cea17c39d3bb020
 vendor/lib64/vendor.mediatek.hardware.gnss-V1-ndk.so|41767a4aef2c3b3ca3fa683cebb1eb79c8bcd5bb
 vendor/lib64/vendor.mediatek.hardware.gnss.batching-V1-ndk.so|b0bd58ee5a815d3c780a71b6ab18541f67a38ed9
 vendor/lib64/vendor.mediatek.hardware.lbs-V1-ndk.so|2e933bde074da5891b0c8219ba8dab2efced6839
-vendor/lib64/vendor.mediatek.hardware.lbs@1.0.so|b9a399777fe9b0e8781a505cf4a51ef796a835ae
 
 # Graphics
 vendor/bin/hw/mt6886/android.hardware.graphics.allocator@4.0-service-mediatek.mt6886;SYMLINK=vendor/bin/hw/android.hardware.graphics.allocator@4.0-service-mediatek
@@ -1142,7 +1141,6 @@ vendor/lib64/vendor.mediatek.hardware.mtkradioex.sim-V1-ndk.so|5d3a54d683405b95b
 vendor/lib64/vendor.mediatek.hardware.mtkradioex.smartratswitch-V1-ndk.so|0e852754cb733a53484a4e76a4ca362bb5d52d08
 vendor/lib64/vendor.mediatek.hardware.mtkradioex.voice-V1-ndk.so|76d2195f9c8cd683ef389daf44c101b6f055e3c4
 vendor/lib64/vendor.mediatek.hardware.netdagent-V1-ndk.so|27d62cb9a6af07929bc6cfc83566ed781a5d1933
-vendor/lib64/vendor.mediatek.hardware.netdagent@1.0.so|68127e917b1df16daf3afbc8ab92266a5c247799
 
 # Radio - IMS
 system_ext/bin/vtservice
